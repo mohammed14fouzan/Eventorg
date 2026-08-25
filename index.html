@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Masters — Elite Tech Talent, On Demand</title>
+  <meta name="description" content="Dev Masters connects businesses with vetted developers, UI/UX designers, data analysts, and cybersecurity specialists — matched in 48 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ LIVE AVAILABILITY BAR ============ -->
+  <div class="live-bar">
+    <span class="live-dot" aria-hidden="true"></span>
+    <p>Q3 Hiring Open — Top 1% Vetted Tech Talent Available Within 48 Hours</p>
+  </div>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-badge">DM</span>
+        <span class="logo-text">Dev Masters</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#developers" class="nav-link">Talent</a></li>
+        <li><a href="#booking" class="nav-link">Booking</a></li>
+        <li><a href="#benefits" class="nav-link">Benefits</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary nav-cta">Book a Developer</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-links">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#developers" class="mobile-link">Talent</a></li>
+        <li><a href="#booking" class="mobile-link">Booking</a></li>
+        <li><a href="#benefits" class="mobile-link">Benefits</a></li>
+        <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+      <a href="#booking" class="btn btn-primary mobile-cta">Book a Developer</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">On-Demand Engineering Talent</span>
+          <h1 class="hero-title">Assemble World-Class Engineering Teams <span class="text-gradient">On Demand</span></h1>
+          <p class="hero-subtitle">
+            Deploy vetted full-stack developers, UI/UX architects, data analysts, and security engineers
+            in as little as 48 hours — no agencies, no guesswork, just shipped work.
+          </p>
+          <div class="hero-actions">
+            <a href="#developers" class="btn btn-primary">Explore Talent Pool</a>
+            <a href="#booking" class="btn btn-secondary">Book a Developer</a>
+          </div>
+
+          <div class="hero-stack-chips" aria-label="Technologies our talent works with">
+            <span class="chip">React</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Python</span>
+            <span class="chip">Figma</span>
+            <span class="chip">AWS</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-card card-1">
+            <span class="floating-icon">⚡</span>
+            <div>
+              <strong>99.4%</strong>
+              <p>Match Rate</p>
+            </div>
+          </div>
+          <div class="floating-card card-2">
+            <span class="floating-icon pulse-icon">🟢</span>
+            <div>
+              <strong>120+</strong>
+              <p>Vetted Devs Ready</p>
+            </div>
+          </div>
+          <div class="floating-card card-3">
+            <span class="floating-icon">🛡️</span>
+            <div>
+              <strong>100%</strong>
+              <p>Risk-Free Trial</p>
+            </div>
+          </div>
+
+          <div class="hero-terminal" aria-hidden="true">
+            <div class="terminal-head">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="terminal-title">match_engine.log</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="prompt">&gt;</span> scanning talent pool<span class="typing-cursor">_</span></p>
+              <p class="terminal-line-2">found 4 senior matches in 1.8s</p>
+              <p class="terminal-line-3">status: <span class="status-ok">READY</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-count="120">0</span><span class="stat-suffix">+</span>
+          <p>Vetted Specialists</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="48">0</span><span class="stat-suffix">h</span>
+          <p>Average Match Time</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="97">0</span><span class="stat-suffix">%</span>
+          <p>Client Retention</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-count="340">0</span><span class="stat-suffix">+</span>
+          <p>Projects Shipped</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2>One roster. Every discipline you need to ship.</h2>
+        <p class="section-sub">Every specialist is interviewed, technically vetted, and reference-checked before they ever reach your inbox.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon-wrap"><span class="service-icon">💻</span></div>
+          <h3>Web &amp; Mobile Development</h3>
+          <p>Full-stack engineers fluent in React, Node, Next.js, and Python — ready to plug into your codebase.</p>
+          <div class="tag-row">
+            <span class="mini-tag">React</span>
+            <span class="mini-tag">Node</span>
+            <span class="mini-tag">Next.js</span>
+            <span class="mini-tag">Python</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon-wrap"><span class="service-icon">🎨</span></div>
+          <h3>UI/UX &amp; Product Design</h3>
+          <p>Product designers who build scalable design systems and prototypes users actually enjoy.</p>
+          <div class="tag-row">
+            <span class="mini-tag">Design Systems</span>
+            <span class="mini-tag">Prototyping</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon-wrap"><span class="service-icon">📊</span></div>
+          <h3>Data Science &amp; Analytics</h3>
+          <p>Analysts and ML engineers who turn raw data into pipelines, dashboards, and shipped models.</p>
+          <div class="tag-row">
+            <span class="mini-tag">Pipelines</span>
+            <span class="mini-tag">BI</span>
+            <span class="mini-tag">ML Models</span>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon-wrap"><span class="service-icon">🔒</span></div>
+          <h3>Cybersecurity &amp; Cloud Auditing</h3>
+          <p>DevSecOps specialists who harden infrastructure and stress-test it before attackers do.</p>
+          <div class="tag-row">
+            <span class="mini-tag">DevSecOps</span>
+            <span class="mini-tag">Penetration Testing</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TALENT DIRECTORY ============ -->
+    <section class="developers" id="developers">
+      <div class="section-head">
+        <span class="eyebrow">Vetted Talent Directory</span>
+        <h2>Meet specialists ready to start this week</h2>
+        <p class="section-sub">Filter by discipline, review the profile, and book a slot in a couple of clicks.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter developers by category">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Developers</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX Designers</button>
+        <button class="filter-btn" data-filter="data">Data Analysts</button>
+        <button class="filter-btn" data-filter="security">Cybersecurity</button>
+      </div>
+
+      <div class="developer-grid" id="developerGrid">
+        <!-- Card 1 -->
+        <article class="dev-card" data-category="web">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Maya Okoro" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Maya Okoro</h3>
+          <p class="dev-title">Senior Full-Stack Engineer</p>
+          <div class="tag-row">
+            <span class="mini-tag">MERN</span>
+            <span class="mini-tag">TypeScript</span>
+            <span class="mini-tag">GraphQL</span>
+          </div>
+          <p class="dev-summary">8 yrs experience · 46 projects shipped</p>
+          <div class="dev-footer">
+            <span class="rate-badge">$65/hr</span>
+            <button class="btn btn-book" data-name="Maya Okoro" data-domain="web">Book This Developer</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="dev-card" data-category="uiux">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Daniel Reyes" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Daniel Reyes</h3>
+          <p class="dev-title">Lead Product Designer</p>
+          <div class="tag-row">
+            <span class="mini-tag">Figma</span>
+            <span class="mini-tag">Design Systems</span>
+            <span class="mini-tag">Webflow</span>
+          </div>
+          <p class="dev-summary">6 yrs experience · 60+ interfaces shipped</p>
+          <div class="dev-footer">
+            <span class="rate-badge">$55/hr</span>
+            <button class="btn btn-book" data-name="Daniel Reyes" data-domain="uiux">Book This Developer</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="dev-card" data-category="data">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Priya Nathan" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Priya Nathan</h3>
+          <p class="dev-title">Senior Data Analyst</p>
+          <div class="tag-row">
+            <span class="mini-tag">Python/SQL</span>
+            <span class="mini-tag">Power BI</span>
+            <span class="mini-tag">Airflow</span>
+          </div>
+          <p class="dev-summary">7 yrs experience · 30 pipelines built</p>
+          <div class="dev-footer">
+            <span class="rate-badge">Full-Time</span>
+            <button class="btn btn-book" data-name="Priya Nathan" data-domain="data">Book This Developer</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="dev-card" data-category="security">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Ethan Brooks" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Ethan Brooks</h3>
+          <p class="dev-title">Cybersecurity &amp; Cloud Auditor</p>
+          <div class="tag-row">
+            <span class="mini-tag">AWS/Docker</span>
+            <span class="mini-tag">Pentesting</span>
+            <span class="mini-tag">Zero Trust</span>
+          </div>
+          <p class="dev-summary">9 yrs experience · 25 audits completed</p>
+          <div class="dev-footer">
+            <span class="rate-badge">$80/hr</span>
+            <button class="btn btn-book" data-name="Ethan Brooks" data-domain="security">Book This Developer</button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="dev-card" data-category="web">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Lucas Ferreira" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Lucas Ferreira</h3>
+          <p class="dev-title">Backend &amp; DevOps Engineer</p>
+          <div class="tag-row">
+            <span class="mini-tag">Node</span>
+            <span class="mini-tag">Kubernetes</span>
+            <span class="mini-tag">Postgres</span>
+          </div>
+          <p class="dev-summary">10 yrs experience · 52 projects shipped</p>
+          <div class="dev-footer">
+            <span class="rate-badge">$70/hr</span>
+            <button class="btn btn-book" data-name="Lucas Ferreira" data-domain="web">Book This Developer</button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="dev-card" data-category="uiux">
+          <div class="dev-card-top">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&h=200&fit=crop&crop=faces" alt="Portrait of Sofia Lindqvist" class="dev-avatar" loading="lazy" />
+            <span class="badge-available">Available Now</span>
+          </div>
+          <h3 class="dev-name">Sofia Lindqvist</h3>
+          <p class="dev-title">UX Researcher &amp; Designer</p>
+          <div class="tag-row">
+            <span class="mini-tag">Figma</span>
+            <span class="mini-tag">User Research</span>
+          </div>
+          <p class="dev-summary">5 yrs experience · 40 research studies</p>
+          <div class="dev-footer">
+            <span class="rate-badge">$50/hr</span>
+            <button class="btn btn-book" data-name="Sofia Lindqvist" data-domain="uiux">Book This Developer</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="booking" id="booking">
+      <div class="section-head">
+        <span class="eyebrow">Direct Booking</span>
+        <h2>Book a developer &amp; lock an interview slot</h2>
+        <p class="section-sub">Fill in a few details — we'll reserve your onboarding pass instantly.</p>
+      </div>
+
+      <div class="booking-container">
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-row">
+            <label for="devSelect">Select Specific Developer</label>
+            <select id="devSelect" name="developer" required>
+              <option value="" disabled selected>Choose a developer</option>
+              <option value="Maya Okoro">Maya Okoro — Full-Stack Engineer</option>
+              <option value="Daniel Reyes">Daniel Reyes — Product Designer</option>
+              <option value="Priya Nathan">Priya Nathan — Data Analyst</option>
+              <option value="Ethan Brooks">Ethan Brooks — Cybersecurity Auditor</option>
+              <option value="Lucas Ferreira">Lucas Ferreira — Backend/DevOps Engineer</option>
+              <option value="Sofia Lindqvist">Sofia Lindqvist — UX Researcher</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="hiringModel">Hiring Model</label>
+            <select id="hiringModel" name="hiringModel" required>
+              <option value="" disabled selected>Choose a hiring model</option>
+              <option value="Hourly">Hourly</option>
+              <option value="Dedicated Full-Time">Dedicated Full-Time</option>
+              <option value="Project Contract">Project Contract</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="companyName">Client / Company Name</label>
+            <input type="text" id="companyName" name="companyName" placeholder="e.g. Northwind Retail Co." required />
+          </div>
+
+          <div class="form-row">
+            <label for="workEmail">Work Email</label>
+            <input type="email" id="workEmail" name="workEmail" placeholder="you@company.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="onboardDate">Preferred Interview / Onboarding Date</label>
+            <input type="date" id="onboardDate" name="onboardDate" required />
+          </div>
+
+          <button type="submit" class="btn btn-primary booking-submit">Confirm Developer Booking</button>
+        </form>
+
+        <div class="booking-confirmation" id="bookingConfirmation" aria-live="polite">
+          <div class="confirmation-placeholder">
+            <span class="confirmation-icon">🗓️</span>
+            <p>Your booking summary will appear here once confirmed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS ============ -->
+    <section class="benefits" id="benefits">
+      <div class="section-head">
+        <span class="eyebrow">Why Dev Masters</span>
+        <h2>Built for speed. Backed by process.</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <article class="benefit-card">
+          <span class="benefit-icon">⏱️</span>
+          <h3>48-Hour Rapid Match</h3>
+          <p>Submit your requirements and get a shortlist of vetted specialists within two business days.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">🛡️</span>
+          <h3>Zero-Risk 14-Day Trial</h3>
+          <p>Work with your matched talent for two weeks — pay nothing if it isn't the right fit.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">✅</span>
+          <h3>Strict 4-Stage Vetting</h3>
+          <p>Every specialist passes technical screens, live pairing, portfolio review, and reference checks.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">🔐</span>
+          <h3>NDA-Backed IP Protection</h3>
+          <p>Every engagement is covered by ironclad NDAs, so your codebase and roadmap stay yours.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="reviews" id="reviews">
+      <div class="section-head">
+        <span class="eyebrow">Client Reviews</span>
+        <h2>Teams that shipped faster with Dev Masters</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"We had a senior full-stack engineer embedded with our team in three days. Dev Masters made hiring feel effortless."</p>
+          <div class="review-meta">
+            <strong>Aisha Kambwili</strong>
+            <span>CTO, Northwind Retail Co.</span>
+          </div>
+          <span class="review-metric">Shipped our MVP 2 months early</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"The vetting process is no joke. Every candidate we interviewed was already better than half our internal shortlist."</p>
+          <div class="review-meta">
+            <strong>Marcus Webb</strong>
+            <span>VP Engineering, Fintra Labs</span>
+          </div>
+          <span class="review-metric">Cut hiring costs by 38%</span>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p class="review-text">"Our security audit surfaced issues we'd missed for years. The 14-day trial made saying yes an easy call."</p>
+          <div class="review-meta">
+            <strong>Elena Sokolova</strong>
+            <span>Head of Product, Harbor Health</span>
+          </div>
+          <span class="review-metric">Zero critical vulnerabilities since</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / CTA ============ -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <h2>Ready to build your team?</h2>
+        <p>Tell us what you need — we'll have a shortlist of vetted specialists in your inbox within 48 hours.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary">Book a Developer</a>
+          <a href="mailto:hello@devmasters.io" class="btn btn-secondary">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-badge">DM</span>
+          <span class="logo-text">Dev Masters</span>
+        </a>
+        <p>
+          One Harbor Plaza, Suite 1200 <br />
+          San Francisco, CA 94105 <br />
+          United States
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Fast Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#developers">Talent Directory</a></li>
+          <li><a href="#booking">Book a Developer</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Connect</h4>
+        <div class="social-row">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Dev Masters on LinkedIn" class="social-link">in</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Dev Masters on X" class="social-link">𝕏</a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Dev Masters on GitHub" class="social-link">gh</a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Dev Masters. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
